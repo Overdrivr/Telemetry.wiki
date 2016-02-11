@@ -9,9 +9,9 @@ If you have used without any problem telemetry on Mbed, feel free to append your
 ## MBED setup instructions
 
 1. Create a new empty project
-2. Import mbed official library (import -> from import wizard then search "mbed")
-3. Import [BufferedSerial](https://developer.mbed.org/users/sam_grove/code/BufferedSerial/) library
-4. Import [telemetry](https://developer.mbed.org/users/Overdrivr/code/telemetry/)
+2. Import `mbed` official library (import -> from import wizard then search "mbed")
+3. Import [`BufferedSerial`](https://developer.mbed.org/users/sam_grove/code/BufferedSerial/) library
+4. Import [`telemetry`](https://developer.mbed.org/users/Overdrivr/code/telemetry/)
 5. Create a main.cpp file and start coding !
 
 ## Projects using telemetry on Mbed
