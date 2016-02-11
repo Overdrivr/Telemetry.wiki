@@ -18,6 +18,8 @@ If you have used without any problem telemetry on Mbed, feel free to append your
 
 ## Projects using telemetry on Mbed
 
-Project | Platform
---------|---------
-[telemetry_sensors_demo](https://developer.mbed.org/users/Overdrivr/code/telemetry_sensors_demo/) | NXP KL25Z
+Project                    | Platform              | Description
+---------------------------|-----------------------|------------
+[telemetry_sensor_demo][1] | NXP KL25Z             | Publishes capacitive slider value on topic `touch`, accelerometer values on `acc:x`,`acc:y`,`acc:z` and an arbitrary topic `throttle`. Subscribed to topic `throttle`, that will accept float32 values and publish changes on same topic.
+
+[1]: (https://developer.mbed.org/users/Overdrivr/code/telemetry_sensors_demo/)
