@@ -17,7 +17,7 @@ TODO: Add a new platform
 Simpler to use than C api
 ## C API
 
-1. Define a `TM_state` structure that you will use as a storage space for variables you want to write from your desktop
+First, define a `TM_state` structure that you will use as a storage space for variables you want to write from your desktop
 *Note: This will soon not be a requirement*
 ```c
 struct TM_state {
@@ -25,7 +25,7 @@ struct TM_state {
 };
 ```
 
-2. The transport (any library that will interface with a communication hardware) must be initialized. The goal is to tell `telemetry` where to read and write communication data.
+Then, the transport (any library that will interface with a communication hardware) must be initialized. The goal is to tell `telemetry` where to read and write communication data.
 
 Your buffered UART or custom library must have the following definition:
 
@@ -61,19 +61,19 @@ void main()
     transport.writeable = writeable;
 ```
 
-3. Instanciate `TM_state`
+Instanciate `TM_state`
 
 ```c
     TM_state myState;
 ```
 
-4. Perform the initialization
+Perform the initialization
 
 ```c
    init_telemetry(&state &transport);
 ```
 
-5. Publish on a topic
+And immediately start publishing on a topic
 ```c
    publish_i32("foo",123);
 ```
