@@ -89,4 +89,4 @@ foo
 123
 ```
 
-[Overview of the complete script](https://gist.github.com/Overdrivr/6c0a9eac19b235fce347.js)
+[Overview of the complete script](https://gist.github.com/Overdrivr/6c0a9eac19b235fce347)
