@@ -75,5 +75,19 @@ void main()
 
 5. Publish on a topic
 ```c
-   publish("foo","bar"
-5. Enter 
+   publish_i32("foo",123);
+```
+And that's it.
+
+If you connect to the device with pytelemetrycli, you can run a few commands to observe the result desktop-side: 
+*todo : animated ttty gif*
+
+```bash
+ >: ls
+foo
+ >: print foo
+123
+```
+
+Here is an overview of the complete script.
+<script src="https://gist.github.com/Overdrivr/6c0a9eac19b235fce347.js"></script>
