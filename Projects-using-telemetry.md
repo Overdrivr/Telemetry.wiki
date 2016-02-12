@@ -1,4 +1,5 @@
-## Projects using telemetry on Mbed
+*Feel free to edit this page if you want to share your project.*
+## Mbed
 
 Project                    | Platform              | Description
 ---------------------------|-----------------------|------------
