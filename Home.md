@@ -17,5 +17,7 @@ TODO:
 
 [Using the C API][5]
 
+[Advanced tutorial][6]
+
 [4]: https://github.com/Overdrivr/Telemetry/wiki/Tutorial-(C-API)
 [5]: https://github.com/Overdrivr/Telemetry/wiki/Tutorial-(C-API)
