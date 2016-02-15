@@ -1,15 +1,19 @@
 This wiki will guide you on how to setup and use telemetry in your next embedded project.
 
-[Setup on mbed][1]
+## setup
+[ARM Mbed][1]
 
-TODO: Setup on Arduino
+TODO: 
+* Arduino
 
-TODO: Setup on a new platform
+[Setup on a new platform][2]
 
 [1]: https://github.com/Overdrivr/Telemetry/wiki/Installation-(mbed)
+[2]: https://github.com/Overdrivr/Telemetry/wiki/Setup-on-a-new-platform
 
-Tutorial (C++ API)
+## tutorials
+[Using the C++ API][4]
+[Using the C API][5]
 
-[Tutorial (C API)][5]
-
+[4]: https://github.com/Overdrivr/Telemetry/wiki/Tutorial-(C-API)
 [5]: https://github.com/Overdrivr/Telemetry/wiki/Tutorial-(C-API)
