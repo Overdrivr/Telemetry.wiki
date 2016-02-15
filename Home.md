@@ -21,3 +21,4 @@ TODO:
 
 [4]: https://github.com/Overdrivr/Telemetry/wiki/Tutorial-(C-API)
 [5]: https://github.com/Overdrivr/Telemetry/wiki/Tutorial-(C-API)
+[6]: https://github.com/Overdrivr/Telemetry/wiki/Advanced-usage
