@@ -5,6 +5,7 @@ This wiki will guide you on how to setup and use telemetry in your next embedded
 [ARM Mbed][1]
 
 [Setup on a new platform][2]
+
 TODO: 
 * Arduino
 
