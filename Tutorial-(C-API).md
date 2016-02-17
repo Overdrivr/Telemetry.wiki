@@ -42,7 +42,7 @@ foo
 
 ## Subscribing
 ### Minimal code
-At this point, you know how to send the data from the device to the computer. But what about the other way ? What about sending data from the computer so you can control the device at distance ?
+At this point, you know how to send the data from the device to the computer. But what about the other way? What about sending data from the computer so you can control the device at distance?
 
 `telemetry` can notify you by calling one of your own custom function every time a frame is received.
 This is called subscribing. Here is how you do it. 
