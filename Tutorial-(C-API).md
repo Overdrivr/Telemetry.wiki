@@ -1,4 +1,4 @@
-This tutorial will guide you on how to `publish` some data from an embedded platform, to your computer, in just a few lines of code. Then, you will learn how to write, from the computer, paramaters on the embedded platform. 
+This tutorial will guide you on how to `publish` some data from an embedded platform, to your computer, in just a few lines of code. Then, you will learn how to write, from the computer, parameters on the embedded platform. 
 
 ## Publishing
 
