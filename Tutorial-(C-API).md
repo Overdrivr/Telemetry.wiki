@@ -81,7 +81,7 @@ void main()
 }
 ```
 
-In this code, what happens ? Well, each time a new frame is received, `myCustomFunction` is called and the variable `myInc` is incremented.
+In this code, what happens ? Well, each time a new frame is received, `myCustomFunction` is called during `update_telemetry` and the variable `myInc` is incremented.
 
 ### Filtering by topic
 
