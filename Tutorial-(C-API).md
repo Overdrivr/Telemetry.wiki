@@ -56,7 +56,7 @@ void myCustomFunction(TM_state * state,  TM_msg * msg)
 }
 ```
 
-As said previously, in the main function, `myCustomFunction` must be subscribed. This way, each time data is received from the computer, `telemetry` will notify you by calling `myCustomFunction``.
+As said previously, in the main function, `myCustomFunction` must be subscribed. This way, each time data is received from the computer, `telemetry` will notify you by calling `myCustomFunction`.
 
 Let's see a practical example with the following code.
 
