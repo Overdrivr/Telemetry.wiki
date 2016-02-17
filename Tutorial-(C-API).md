@@ -84,30 +84,13 @@ void main()
 In this code, what happens ? Well, each time a new frame is received, `myCustomFunction` is called during `update_telemetry` and the variable `myInc` is incremented.
 
 ### Filtering by topic
+Incrementing a variable for any received frame is fine but not that much interesting. Let's spice things up a little bit.
 
-What if you wanted to increment only if the received topic was `foofoo` ? Just a couple of modifications are required.
+Let's increment the variable `myInc` only if a topic "foobar" was received. 
 
-```c
-#include "string.h"
+You can get the topic associated with any frame using the second argument ` TM_msg * msg` of `myCustomFunction`.
 
-static uint8_t myInc;
-
-void myCustomFunction(TM_state * state,  TM_msg * msg)
-{
-   // See http://www.cplusplus.com/reference/cstring/strcmp/
-   if(strcmp("foofoo",data->topic) == 0)
-   {
-      // topic matches foo, so increment
-      myInc++;
-   }
-}
-// no change in main()
-```
-
-### Filtering by topic
-Incrementing a variable for any received frame is fine but not that much interesting.
-
-It would be better to increment the variable only if a topic "foobar" was received. You can get the topic of any frame in your callback `myCustomFunction` with the second argument ` TM_msg * msg`. `TM_msg` is a data structure, defined by `telemetry`, that contains all the informations about a received frame (its topic, the payload, etc). `TM_msg` has the following definition.
+`TM_msg` is a data structure, defined by `telemetry`, that contains all the informations about a received frame (its topic, the payload, etc). `TM_msg` has the following definition.
 
 ```c
 struct TM_msg {
