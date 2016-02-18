@@ -1,5 +1,7 @@
 This wiki will guide you on how to setup and use telemetry in your next embedded project.
 
+*Note: Wiki in progress. WIP. Improvements in the days to come.*
+
 ## setup
 
 [list of supported platforms](https://github.com/Overdrivr/Telemetry/wiki/List-of-supported-platforms)
