@@ -2,7 +2,7 @@ This wiki will guide you on how to setup and use telemetry in your next embedded
 
 ## setup
 
-[list of supported platforms]
+[list of supported platforms](https://github.com/Overdrivr/Telemetry/wiki/List-of-supported-platforms)
 
 * [ARM Mbed][1]
 * Arduino : *to be done*
