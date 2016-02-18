@@ -12,7 +12,7 @@ TODO:
 [1]: https://github.com/Overdrivr/Telemetry/wiki/Installation-(mbed)
 [2]: https://github.com/Overdrivr/Telemetry/wiki/Setup-on-a-new-platform
 
-## tutorials
+## utilisation
 
 [Using the C++ API][4]
 
