@@ -76,7 +76,7 @@ void main()
 
     for( ; ; )
     {
-        update_telemetry();
+        update_telemetry(0.0);
     }
 }
 ```
@@ -151,9 +151,9 @@ static uint8_t myInc;
 
 void myCustomFunction(TM_state * state,  TM_msg * msg)
 {
-   if(strcmp("foobar",data->topic) == 0)
+   if(strcmp("footer",msg->topic) == 0)
    {
-      if(data->type == TM_uint8) // Filter by datatype
+      if(msg->type == TM_uint8) // Filter by datatype
       {
           myInc++;
       }
@@ -190,9 +190,9 @@ static uint8_t myInc;
 
 void myCustomFunction(TM_state * state,  TM_msg * msg)
 {
-   if(strcmp("foofoo",data->topic) == 0)
+   if(strcmp("foofoo",msg->topic) == 0)
    {
-      if(data->type == TM_uint8)
+      if(msg->type == TM_uint8)
       {
          if(emplace_u8(msg, &myInc)
          {
