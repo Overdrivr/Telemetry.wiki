@@ -29,3 +29,8 @@ This wiki will guide you on how to setup and use telemetry in your next embedded
 [4]: https://github.com/Overdrivr/Telemetry/wiki/Tutorial-(C-API)
 [5]: https://github.com/Overdrivr/Telemetry/wiki/Tutorial-(C-API)
 [6]: https://github.com/Overdrivr/Telemetry/wiki/Advanced-usage
+
+## Examples and projects
+
+* [List of official examples](Projects-using-telemetry)
+* List of projects using telemetry
