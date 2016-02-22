@@ -18,7 +18,7 @@ This wiki will guide you on how to setup and use telemetry in your next embedded
 [1]: https://github.com/Overdrivr/Telemetry/wiki/Installation-(mbed)
 [2]: https://github.com/Overdrivr/Telemetry/wiki/Setup-on-a-new-platform
 
-## utilization
+## usage
 
 [Using the C++ API][4]
 
