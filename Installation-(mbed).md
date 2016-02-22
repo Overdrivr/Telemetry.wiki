@@ -4,7 +4,7 @@ In theory, `telemetry` is compatible with any [mbed enabled platform](https://de
 
 At the moment, this represents 85 different boards from 12 different manufacturers (ARM, Atmel, NXP, Maxim, Nordic, etc.)
 
-If you have used without any problem telemetry on Mbed, feel free to append your project at the end of this page.
+If you have used without any problem telemetry on Mbed, feel free to open a ticket with the tag `Project` and I will add it to the [official list](Projects-using-telemetry).
 
 ## MBED setup instructions
 
