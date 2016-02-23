@@ -1,10 +1,16 @@
 # The awesome features
 
-We believe the combination of Pytelemetry(PC) and Telemetry(embedded) and Pytelemetry-CLI(PC tool) is awesome for enabling communications with an embedded device. But why should you believe us ?
+We believe the combination of:
 
-Here is why:
+* `Pytelemetry`[![PyPI version](https://badge.fury.io/py/pytelemetry.svg)](https://badge.fury.io/py/pytelemetry)
+* `Telemetry` (for Mbed, Arduino, or any platform really)
+* and the command line interface `Pytelemetrycli`[![PyPI version](https://badge.fury.io/py/pytelemetrycli.svg)](https://badge.fury.io/py/pytelemetrycli)
 
-#### A clean syntax
+is awesome for enabling your next-communication based project with an embedded device. 
+
+But why should you believe us ? Here is a non-exhaustive list.
+
+#### A clean syntax for the embedded protocol
 
 ```c
 #include "telemetry/Telemetry.hpp"
@@ -21,7 +27,7 @@ int main()
 }
 ``` 
 
-#### ... that is understood by a simple command line interface
+#### ... that talks to a simple command line interface
 
 ```bash
 :> serial com20
@@ -122,7 +128,7 @@ Connected to com20 at [9600] bauds.
 :> pub anyTopicwhatever 3 --i8
 ```
 
-#### or a python script also using a clean and very linear syntax
+#### ... or a python script also using a clean and very linear syntax
 ```python
     from pytelemetry import Pytelemetry
     from pytelemetry.transports.serialtransport import *
@@ -137,7 +143,7 @@ Connected to com20 at [9600] bauds.
     transport.disconnect()
 ```
 
-#### You can write parameters only for a given received topic
+#### Telemetry also lets you write parameters only for a given received topic
 
 ```c
 #include "telemetry/Telemetry.hpp"
@@ -171,3 +177,21 @@ int main()
    }
 }
 ``` 
+
+#### and also
+
+* a clean and concise API
+* a well tested library, going towards battle-tested.
+* support of Mbed (and soon) Arduino, which translates into 200+ different boards supported
+* fully logged raw and undecoded data stream, that will enable later a live-replay of a session inside the CLI
+* use of modern and powerful technologies such as Gradle for build and automation, Appveyor for Continuous Integration and testing
+
+#### in the future
+* support of Arduino
+* replay / step-by-step / pause a logged session
+* all repositories under continuous integration
+* topics groups using topics-based syntax with slash character `foo/bar`, `foo/qux`
+
+#### Where to start ?
+
+Head [to the wiki](wiki) and read the setup instructions. Shout for help on gitter [![Join the chat at https://gitter.im/Overdrivr/pytelemetry](https://badges.gitter.im/Overdrivr/pytelemetry.svg)](https://gitter.im/Overdrivr/pytelemetry?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)  if you are stuck somewhere.
