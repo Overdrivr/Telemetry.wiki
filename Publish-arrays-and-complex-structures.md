@@ -15,13 +15,12 @@ See what happened there ? Using the two-points character **`:`** as a delimiter,
 
 The Python implementation natively understands this syntax, and also the plots opened by the command line interface. You have nothing special to do.
 
-For instance, in the command line interface, if you open a plot by typing `plot qux`, the plot will not display the evolution of qux in time, but instead it will plot the y value `7.5` received with `qux:0` at x = 0. 
+For instance, in the command line interface, if you open a plot by typing `plot qux`, the plot will not display the evolution of qux in time, but instead it will plot the y value `7.5` received with `qux:0` at x=0. 
 
-At x = 1, the y value will be `6.1` 
-
-At x = 2, the y value will be `9.6` 
-
-At x = 3, the y value will be `8.3` 
+* At `x = 1`, `y = 6.1` 
+* At `x = 2`, `y = 9.6` 
+* At `x = 3`, `y = 8.3` 
+* etc.
 
 It is possible to compact the publishing code by using a loop
 ```
@@ -40,6 +39,10 @@ for(uint32_t i = 0 ; i < 15 ; i++)
     publish_f32(topic, values[i]);
 }
 ```
+
+Notes: 
+* topics indexes don't have to follow one another. You can publish in this order `cos:3`, `cos:1`, `cos:2`
+* topics indexes can be sparse. `cos:12`, `cos:45`, `cos:18`
 
 ## Build groups
 
