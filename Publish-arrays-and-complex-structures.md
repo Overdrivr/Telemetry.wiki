@@ -27,7 +27,8 @@ It is possible to compact the publishing code by using a loop
 float values[16] = {7.5, 6.1, 9.6, 4.5, ...,8.3};
 
 // A buffer for storing our topic in a loop. 
-// Don't forget to add enough numbers to reserve enough space. Here we go up to 2 digits (16 entries) so we use '00'
+// Don't forget to add enough numbers to reserve enough space.
+// Here we go up to 2 digits (16 entries) so we use '00'
 char [] topic = "qux:00";
 
 for(uint32_t i = 0 ; i < 15 ; i++)
