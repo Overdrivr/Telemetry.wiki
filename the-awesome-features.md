@@ -180,7 +180,6 @@ int main()
 
 #### and also
 
-* a clean and concise API
 * a well tested library, going towards battle-tested.
 * support of Mbed (and soon) Arduino, which translates into 200+ different boards supported
 * fully logged raw and undecoded data stream, that will enable later a live-replay of a session inside the CLI
