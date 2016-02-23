@@ -187,6 +187,7 @@ int main()
 * use of modern and powerful technologies such as Gradle for build and automation, Appveyor for Continuous Integration and testing
 
 #### in the future
+
 * support of Arduino
 * replay / step-by-step / pause a logged session
 * all repositories under continuous integration
