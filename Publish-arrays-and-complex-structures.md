@@ -1,5 +1,5 @@
 ## Publish arrays
-Since release 1.1.1 of pytelemetry, the python implementation can understand a specific syntax for topics that enables publishing arrays and sparse arrays.
+It is possible to use a specific syntax for topics that enables publishing arrays and sparse arrays.
 
 Let's see it in practice. To publish a 16 items array of floating point values to topic `qux`, all you need to do is to make the following calls in your Telemetry-enabled embedded code.
 ```
