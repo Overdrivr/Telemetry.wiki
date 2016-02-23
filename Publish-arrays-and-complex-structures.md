@@ -2,7 +2,7 @@
 It is possible to use a specific syntax for topics that enables publishing arrays and sparse arrays.
 
 Let's see it in practice. To publish a 16 items array of floating point values to topic `qux`, all you need to do is to make the following calls in your Telemetry-enabled embedded code.
-```
+```c
 publish_f32("qux:0", 7.5);
 publish_f32("qux:1", 6.1);
 publish_f32("qux:2", 9.6);
@@ -23,7 +23,7 @@ For instance, in the command line interface, if you open a plot by typing `plot 
 * etc.
 
 It is possible to compact the publishing code by using a loop
-```
+```c
 float values[16] = {7.5, 6.1, 9.6, 4.5, ...,8.3};
 
 // A buffer for storing our topic in a loop. 
