@@ -15,7 +15,7 @@ See what happened there ? Using the two-points character **`:`** as a delimiter,
 
 The Python implementation natively understands this syntax, and also the plots opened by the command line interface. You have nothing special to do.
 
-For instance, in the command line interface, if you open a plot by typing `plot qux`, the plot will not display the evolution of qux in time, but instead it will plot the y value `7.5` received with `qux:0` at x=0. 
+For instance, in the command line interface, if you open a plot by typing `plot qux`, the plot will not display the evolution of qux in time, but instead it will plot the y value `7.5` received with `qux:0` at `x=0`. 
 
 * At `x = 1`, `y = 6.1` 
 * At `x = 2`, `y = 9.6` 
