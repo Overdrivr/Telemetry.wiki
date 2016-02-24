@@ -3,7 +3,7 @@
 We believe the combination of:
 
 * [`Pytelemetry`](https://github.com/Overdrivr/pytelemetry)[![PyPI version](https://badge.fury.io/py/pytelemetry.svg)](https://badge.fury.io/py/pytelemetry)
-* `Telemetry` (for Mbed, Arduino, or any platform really)
+* [`Telemetry`](https://github.com/Overdrivr/telemetry) (Mbed, Arduino, or any platform really)
 * and eventually the almighty command line interface [`Pytelemetrycli`](https://github.com/Overdrivr/pytelemetrycli)[![PyPI version](https://badge.fury.io/py/pytelemetrycli.svg)](https://badge.fury.io/py/pytelemetrycli)
 
 is awesome for enabling your next-communication based project with an embedded device. 
