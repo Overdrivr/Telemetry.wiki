@@ -1,4 +1,4 @@
-# The awesome features
+# awesome features
 
 We believe the combination of:
 
@@ -180,7 +180,8 @@ int main()
 
 #### and also
 
-* a well tested library, going towards battle-tested.
+* a ultra-portable library, written in pure C (with C++ bindings for Mbed and soon Arduino)
+* a well tested library, [going towards battle-tested](https://github.com/Overdrivr/Telemetry/branches).
 * support of Mbed (and soon) Arduino, which translates into 200+ different boards supported
 * fully logged raw and undecoded data stream, that will enable later a live-replay of a session inside the CLI
 * use of modern and powerful technologies such as Gradle for build and automation, Appveyor for Continuous Integration and testing
