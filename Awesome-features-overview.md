@@ -1,5 +1,3 @@
-# awesome features
-
 We believe the combination of:
 
 * [`Pytelemetry`](https://github.com/Overdrivr/pytelemetry)[![PyPI version](https://badge.fury.io/py/pytelemetry.svg)](https://badge.fury.io/py/pytelemetry)
