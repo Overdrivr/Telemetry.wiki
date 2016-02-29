@@ -10,7 +10,6 @@ In practice, it provides a set of functions to you, the developer, to improve co
 * How can you organize the exchanged data which can be of very different nature inside a single app ?
 * How can you do all of the above, in real-time ?
 
-If you have already done embedded development in the past, you may have struggled to exchange data between efficiently between your PC application and the embedded application. `telemetry` solves this problem for good so you can focus on actually developing application logic.
 
 ### Principle
 Data is exchanged through a point-to-point communication channel (for now, serial ports through wire or bluetooth).
