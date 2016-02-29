@@ -28,5 +28,17 @@ Thus, any communication frame sent by telemetry contains the topic (a string of 
     +--------------+----------+--------------------------+----------------+
 
 The channels are **uni-directional**. You can publish (= write) on topic `foo` from the PC to the embedded application. 
+
+    PC                                              Embedded
+       *foo*
+       -------------------------------------------> 123
+      
 And in the same time you can also publish other values on same topic `foo`, but this time **in the other way around** (Embedded->PC), without any form of interference.
 
+    PC                                              Embedded
+          foo
+    123   -------------------------------------------> 123
+                                               
+                                                   foo
+    'Hey' <-------------------------------------------  'Hey' 
+    
