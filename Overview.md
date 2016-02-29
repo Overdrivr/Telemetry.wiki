@@ -16,7 +16,7 @@ If you have already done embedded development in the past, you may have struggle
 Data is exchanged through a point-to-point communication channel (for now, serial ports through wire or bluetooth).
 To identify each piece of information sent over the channel, `telemetry` lets you assign a label to it. This is called a `topic`.
 
-```
+```c
 // topic here is 'someTopic'
 // Data is unsigned integer with value 123
 publish_u8("someTopic,123);
