@@ -20,9 +20,9 @@ This wiki will guide you on how to setup and use telemetry in your next embedded
 
 ## usage
 
-*[Telemetry C++ tutorial (for Mbed, Arduino)][4]
-*[Telemetry C tutorial][5]
-*[Advanced tutorial (C/C++)][6]
+* [Telemetry C++ tutorial (for Mbed, Arduino)][4]
+* [Telemetry C tutorial][5]
+* [Advanced tutorial (C/C++)][6]
 
 [4]: https://github.com/Overdrivr/Telemetry/wiki/Tutorial-(C-API)
 [5]: https://github.com/Overdrivr/Telemetry/wiki/Tutorial-(C-API)
