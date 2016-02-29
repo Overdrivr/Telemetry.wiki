@@ -21,7 +21,11 @@ To identify each piece of information sent over the channel, `telemetry` lets yo
 publish_u8("someTopic,123);
 ```
 
-Thus, any communication frame sent by telemetry contains the topic (a string of characters) and the data itself (a number or a message). It also contains extra fields to ensure the frame was not corrupted, etc. We will come back to that later.
+Thus, any communication frame sent by telemetry contains the topic (a string of characters) and the data itself (a number or a message). It also contains extra fields to ensure the frame was not corrupted, etc. You can use the following mental model of the frame.
+
+    +--------------+----------+--------------------------+----------------+
+    | extra fields |  topic   | data (1 byte to 4 bytes) |  extra fields  |
+    +--------------+----------+--------------------------+----------------+
 
 The channels are **uni-directional**. You can publish (= write) on topic `foo` from the PC to the embedded application. 
 And in the same time you can also publish other values on same topic `foo`, but this time **in the other way around** (Embedded->PC), without any form of interference.
