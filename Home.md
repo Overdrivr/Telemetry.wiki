@@ -1,6 +1,8 @@
 This wiki will guide you on how to setup and use `telemetry` in your next embedded project.
 
-`telemetry` is a communication protocol. It offers (among many other things) an alternative to `serial.printf` that is smarter, lighter and much more powerful. If you intend to remotely control or monitor an embedded application from your laptop, this is the perfect tool for the job.
+`telemetry` is a communication protocol. It offers (among many other things) an alternative to `serial.printf` that is smarter, lighter and much more powerful.
+
+If you intend to remotely control or monitor an embedded application from your laptop, this is the perfect tool for the job.
 
 *Note: Wiki in progress. WIP. Improvements in the days to come.*
 
