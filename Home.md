@@ -23,7 +23,7 @@ If you intend to remotely control or monitor an embedded application from your l
 [1]: https://github.com/Overdrivr/Telemetry/wiki/Installation-(mbed)
 [2]: https://github.com/Overdrivr/Telemetry/wiki/Setup-on-a-new-platform
 
-## tutorials
+## tutorials for embedded
 
 * [Telemetry C++ tutorial (for Mbed, Arduino)][4]
 * [Telemetry C tutorial][5]
@@ -33,12 +33,16 @@ If you intend to remotely control or monitor an embedded application from your l
 [5]: https://github.com/Overdrivr/Telemetry/wiki/Tutorial-(C-API)
 [6]: https://github.com/Overdrivr/Telemetry/wiki/Advanced-usage
 
-## Desktop-side programming and debug
+## tutorials for PC
 
 * Fast debugging with the command line interface (*todo*)
 * Writing a python application for controlling an embedded device (*todo*)
 
-## Examples and projects
+## examples and projects
 
 * [List of official examples](Projects-using-telemetry)
 * List of projects using telemetry
+
+## contributing
+* Guidelines (*todo*)
+* Description of the build and test flow (must read for contributors)
