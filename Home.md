@@ -16,12 +16,13 @@ If you intend to remotely control or monitor an embedded application from your l
 [list of supported platforms](https://github.com/Overdrivr/Telemetry/wiki/List-of-supported-platforms)
 
 * [ARM Mbed][1]
-* Arduino : *to be done*
-+ [Setup on a new platform][2]
+* [Arduino][2]
++ [Setup on a new platform][3]
 
 
 [1]: https://github.com/Overdrivr/Telemetry/wiki/Installation-(mbed)
-[2]: https://github.com/Overdrivr/Telemetry/wiki/Setup-on-a-new-platform
+[3]: https://github.com/Overdrivr/Telemetry/wiki/Setup-on-a-new-platform
+[2]: Installation-(Arduino)
 
 ## Tutorials for embedded
 
