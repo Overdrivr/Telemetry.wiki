@@ -10,31 +10,23 @@ If you intend to remotely control or monitor an embedded application from your l
 * [Must-read ! Overview of the library](Overview)
 * [Protocol description](Protocol-description)
 * [All the good stuff inside Telemetry](Awesome-features-overview)
+* [list of supported platforms](https://github.com/Overdrivr/Telemetry/wiki/List-of-supported-platforms)
 
 ## Setup
 
-[list of supported platforms](https://github.com/Overdrivr/Telemetry/wiki/List-of-supported-platforms)
+* [ARM Mbed](Installation-(mbed))
+* [Arduino](Installation-(Arduino))
+* [Setup on a new platform](Setup-on-a-new-platform)
 
-* [ARM Mbed][1]
-* [Arduino][2]
-+ [Setup on a new platform][3]
+## Get started for embedded platforms
 
+* [Telemetry with Mbed and C++](Tutorial-(Mbed))
+* [Telemetry with Arduino](Tutorial-(Arduino))
+* [Telemetry with C api](Tutorial-(C-API))
+* [Advanced features](Advanced-usage)
 
-[1]: https://github.com/Overdrivr/Telemetry/wiki/Installation-(mbed)
-[3]: https://github.com/Overdrivr/Telemetry/wiki/Setup-on-a-new-platform
-[2]: Installation-(Arduino)
-
-## Tutorials for embedded
-
-* [Telemetry C++ tutorial (for Mbed, Arduino)][4]
-* [Telemetry C tutorial][5]
-* [Advanced tutorial (C/C++)][6]
-
-[4]: https://github.com/Overdrivr/Telemetry/wiki/Tutorial-(C-API)
-[5]: https://github.com/Overdrivr/Telemetry/wiki/Tutorial-(C-API)
-[6]: https://github.com/Overdrivr/Telemetry/wiki/Advanced-usage
-
-## Tutorials for PC
+## Remote debug and control
+From your computer, debug any `telemetry` enabled embedded program, or take control remotely.
 
 * Fast debugging with the command line interface (*todo*)
 * Writing a python application for controlling an embedded device (*todo*)
