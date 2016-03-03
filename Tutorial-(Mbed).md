@@ -80,11 +80,15 @@ void myCustomFunction(TM_state * state, TM_msg * msg)
     myInc++;
 }
 
+struct TM_state {
+};
+
 void main()
 {
     myInc = 0;
     init_telemetry();
-    subscribe(myCustomFunction); // Subscribe our function to be notified 
+    TM_state state;
+    subscribe(myCustomFunction,&state); // Subscribe our function to be notified 
 
     for( ; ; )
     {
@@ -93,7 +97,7 @@ void main()
 }
 ```
 
-In this code, each time a new frame is received, `myCustomFunction` is called (during `update_telemetry`), causing the variable `myInc` to be incremented.
+In this code, each time a new frame is received, `myCustomFunction` is called (during `update_telemetry`), causing the variable `myInc` to be incremented. Forget for now the TM_state data structure. You will see later on what it is used for. 
 
 ### Filtering by topic
 
@@ -168,11 +172,15 @@ void myCustomFunction(TM_state * state,  TM_msg * msg)
    }
 }
 
+struct TM_state {
+};
+
 void main()
 {
     myInc = 0;
     init_telemetry();
-    subscribe(myCustomFunction); 
+    TM_state state;
+    subscribe(myCustomFunction, &state); 
 
     for( ; ; )
     {
