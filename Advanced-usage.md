@@ -2,7 +2,7 @@
 
 So far in the basic examples, only global variables were modified from the subscribed function.
 
-```
+```c
 static uint8_t myInc;
 
 void myCustomFunction(TM_state * state, TM_msg * msg)
@@ -32,7 +32,7 @@ While this is easy to understand, it is usually better to avoid using global var
 
 This is an equivalent of the previous code using `TM_state` instead of global variables.
 
-```
+```c
 void myCustomFunction(TM_state * state, TM_msg * msg)
 {
     state->myInc++;
