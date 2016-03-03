@@ -67,18 +67,29 @@ Sometimes, you will need to send from the embedded device some more complex data
 Telemetry offers some support for several complex structures by inserting extra indentifiers *inside* the topic character string.
 
 ### Groups
+
 Special character : `/` (slash)
+
 `foo/bar`, somedata
+
 `foo/qux`, 123
 
 ### Indexed topics (arrays, sparse arrays)
+
 Special character : `:` (two-points)
+
 `foo:1`, myArray[1]
+
 `foo:2`, myArray[2]
+
 `foo:3`, myArray[5]
 
 ### Hash-tagged topics (spatial coordinates and matrix)
+
 Special character : `#` (hashtag)
+
 `foo#xy`, 0.1, 0.5
+
 `foo#xyz` , 0.1, 0.5, 0.8
+
 `foo#m22` , 11, 12, 21, 22
