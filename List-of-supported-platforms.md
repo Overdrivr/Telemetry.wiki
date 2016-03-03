@@ -7,9 +7,9 @@ Mbed is an interesting platform for may reasons:
 * requires no software to install, can start coding immediately
 * extremely easy to use for anyone
 
-Arduino will soon be supported.
+[Arduino](https://www.arduino.cc/) is also officially supported.
  
 ## C
 There is no platform **officially** supported in C, because that would require to support individual boards and represents an impossible amount of work.
 
-However, you can use Telemetry in C-language without issue. You will just need to write the device-specific routines, which is not very complicated. See the [instructions](Setup-on-a-new-platform).
+However, it is very **easy** to use Telemetry in C-language without issue. You will just need to write the device-specific routines, which is not complicated. See the [instructions](Setup-on-a-new-platform).
