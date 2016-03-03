@@ -20,7 +20,7 @@ If you intend to remotely control or monitor an embedded application from your l
 
 ## Get started for embedded platforms
 
-* [Telemetry with Mbed and C++](Tutorial-(Mbed))
+* [Telemetry with Mbed and C++](Tutorial-(Mbed)) *in cleanup*
 * [Telemetry with Arduino](Tutorial-(Arduino)) *in writing*
 * [Telemetry with C api](Tutorial-(C-API))
 * [Advanced features](Advanced-usage)
