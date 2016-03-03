@@ -41,4 +41,3 @@ And in the same time you can also publish other values on same topic `foo`, but 
                                                
                                                    foo
     'Hey' <-------------------------------------------  'Hey' 
-    
