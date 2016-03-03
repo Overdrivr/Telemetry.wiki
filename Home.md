@@ -10,7 +10,7 @@ If you intend to remotely control or monitor an embedded application from your l
 * [Must-read ! Overview of the library](Overview)
 * [Protocol description](Protocol-description)
 * [All the good stuff inside Telemetry](Awesome-features-overview)
-* [list of supported platforms](https://github.com/Overdrivr/Telemetry/wiki/List-of-supported-platforms)
+* [List of supported platforms](https://github.com/Overdrivr/Telemetry/wiki/List-of-supported-platforms)
 
 ## Setup
 
@@ -21,7 +21,7 @@ If you intend to remotely control or monitor an embedded application from your l
 ## Get started for embedded platforms
 
 * [Telemetry with Mbed and C++](Tutorial-(Mbed))
-* [Telemetry with Arduino](Tutorial-(Arduino))
+* [Telemetry with Arduino](Tutorial-(Arduino)) *in writing*
 * [Telemetry with C api](Tutorial-(C-API))
 * [Advanced features](Advanced-usage)
 
