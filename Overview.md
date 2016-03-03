@@ -5,11 +5,10 @@ In practice, it provides a set of functions to you, the developer, to improve co
 ### Why `telemetry` ?
 
 `telemetry` fills the gap for several overlapping problems:
-* How can you send a command to a remote application using a single function call ?
 * How can you receive and easily plot remote application data for fast prototyping ?
+* How can you send a command to a remote application very easily ?
 * How can you organize the exchanged data which can be of very different nature inside a single app ?
 * How can you do all of the above, in real-time ?
-
 
 ### Principle
 Data is exchanged through a point-to-point communication channel (for now, serial ports through wire or bluetooth).
