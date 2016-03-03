@@ -178,19 +178,14 @@ int main()
 
 #### and also
 
-* a ultra-portable library, written in pure C (with C++ bindings for Mbed and soon Arduino)
-* a well tested library, [going towards battle-tested](https://github.com/Overdrivr/Telemetry/branches).
-* support of Mbed (and soon) Arduino, which translates into 200+ different boards supported
+* a ultra-portable library, written in pure C (with C++ bindings for Mbed and Arduino)
+* an extremely well tested library, with unit and integration tests.
+* supporting ARM Mbed and Arduino, which translates into 200+ different boards
 * fully logged raw and undecoded data stream, that will enable later a live-replay of a session inside the CLI
 * use of modern and powerful technologies such as Gradle for build and automation, Appveyor for Continuous Integration and testing
 
 #### in the future
 
-* support of Arduino
 * replay / step-by-step / pause a logged session
 * all repositories under continuous integration
 * topics groups using topics-based syntax with slash character `foo/bar`, `foo/qux`
-
-#### Where to start ?
-
-Head [to the wiki](wiki) and read the setup instructions. Shout for help on gitter [![Join the chat at https://gitter.im/Overdrivr/pytelemetry](https://badges.gitter.im/Overdrivr/pytelemetry.svg)](https://gitter.im/Overdrivr/pytelemetry?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)  if you are stuck somewhere.
