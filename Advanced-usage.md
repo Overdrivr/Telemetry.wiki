@@ -82,7 +82,7 @@ Special character : `:` (two-points)
 
 `foo:2`, myArray[2]
 
-`foo:3`, myArray[5]
+`foo:5`, myArray[5]
 
 ### Hash-tagged topics (spatial coordinates and matrix)
 
