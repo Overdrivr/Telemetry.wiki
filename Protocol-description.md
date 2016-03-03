@@ -16,7 +16,7 @@ The frame has the following structure.
 
 ### More about the protocol
 
-The protocol is loosely inspired on the [Publish-Subscribe][1] pattern. It differs mainly on a single point ; with `telemetry`, both ends of the channel are in the same time publishers and subscribers. Basically, both PC and embedded application can send and receive data.  
+The protocol is loosely inspired on the [Publish-Subscribe][1] pattern. Compared to this pattern, with `telemetry` the main difference is that both ends of the channel are in the same time publishers and subscribers. Basically, both PC and embedded application can send and receive data.  
 
 Such approach enables an extremely clean architecture, and the very loose coupling between both devices makes the code and processing much simpler. Each end of the communication channel is not aware of the other one. It just processes any received data, and publishes its own data without worrying about the other. 
 
