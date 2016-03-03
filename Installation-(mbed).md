@@ -13,3 +13,4 @@ If you have used without any problem telemetry on Mbed, feel free to open a tick
 3. Import [`telemetry`](https://developer.mbed.org/users/Overdrivr/code/telemetry/) (inside the online IDE, use the import wizard then search "telemetry". For now it is on page 2).
 4. Create a `main.cpp` file and start coding !
 
+See next the [*tutorial for Mbed*](Tutorial-(Mbed))
