@@ -50,18 +50,16 @@ foo
 123
 ```
 
-[Overview of the complete script](https://gist.github.com/Overdrivr/6c0a9eac19b235fce347)
-
-# NOTE : Next part in process of writing
-
 ## Subscribing
 ### Minimal code
-At this point, you know how to send the data from the device to the computer. But what about the other way? What about sending data from the computer so you can control the device at distance?
+At this point, you know how to send the data from the device to the computer. But what about the other way around ?
 
 `telemetry` can notify you by calling one of your own custom function every time a frame is received.
 This is called subscribing. Here is how you do it. 
 
-First, declare a function with the following signature. It must return `void`, and has two arguments `TM_state*` and  `TM_msg*`. You will understand later the reason behind it and the flexibility it provides.
+The function called for telemetry should all have the same signature. Such a function must return `void`, and has two arguments `TM_state*` and  `TM_msg*`. In a first time, let's ignore those parameters.
+
+Here is an example of such a function.
 
 ```c
 void myCustomFunction(TM_state * state,  TM_msg * msg)
@@ -70,9 +68,9 @@ void myCustomFunction(TM_state * state,  TM_msg * msg)
 }
 ```
 
-As said previously, in the main function, `myCustomFunction` must be subscribed. This way, each time data is received from the computer, `telemetry` will notify you by calling `myCustomFunction`.
+In the main function, `myCustomFunction` will be *subscribed*. Each time new data is received from the computer, `telemetry` will call `myCustomFunction`.
 
-Let's see a practical example with the following code.
+Consider the following code.
 
 ```c
 static uint8_t myInc;
@@ -95,12 +93,13 @@ void main()
 }
 ```
 
-In this code, what happens ? Well, each time a new frame is received, `myCustomFunction` is called during `update_telemetry` and the variable `myInc` is incremented.
+In this code, each time a new frame is received, `myCustomFunction` is called (during `update_telemetry`), causing the variable `myInc` to be incremented.
 
 ### Filtering by topic
+
 Incrementing a variable for any received frame is fine but not that much interesting. Let's spice things up a little bit.
 
-Let's increment the variable `myInc` only if a topic "foobar" was received. 
+Now, the variable `myInc` will be incremented only if a frame with the topic "foobar" was received. 
 
 You can get the topic associated with any frame using the second argument ` TM_msg * msg` of `myCustomFunction`.
 
@@ -134,13 +133,11 @@ This code is pretty much self-explanatory. We are using the standard `strcmp` fu
 
 ### Filtering by data type
 
-Now that you know how to filter by topic, let's filter by received data type.
+It is also possible to filter by received data type.
 
-Telemetry supports all standard [portable datatypes](https://github.com/Overdrivr/Telemetry/wiki/Fundamentals#data-types) and strings.
+`Telemetry` supports all standard [portable datatypes](https://github.com/Overdrivr/Telemetry/wiki/Fundamentals#data-types) and strings.
 
-We will increment `myInc` only if:
-* the data was send under topic `foobar` (you already know how) 
-* the received data was of type `uint8_t`.
+In the next example, `myInc` will be incremented only if the received data was of type `uint8_t`.
 
 The data type of a frame is also contained in `TM_msg`, precisely under `msg->type`.
 All supported datatypes are enumerated by `telemetry` in `TM_type`:
@@ -157,7 +154,7 @@ enum TM_type {
   TM_string = 7   // string
 };
 ```
-Again, just a couple of modifications are required to `myCustomFunction`.
+Again, just a couple of modifications are required to `myCustomFunction` to filter by datatype.
 
 ```c
 #include "string.h"
@@ -165,15 +162,23 @@ static uint8_t myInc;
 
 void myCustomFunction(TM_state * state,  TM_msg * msg)
 {
-   if(strcmp("footer",msg->topic) == 0)
+   if(msg->type == TM_uint8) // Filter by datatype
    {
-      if(msg->type == TM_uint8) // Filter by datatype
-      {
-          myInc++;
-      }
+       myInc++;
    }
 }
-// no change in main()
+
+void main()
+{
+    myInc = 0;
+    init_telemetry();
+    subscribe(myCustomFunction); 
+
+    for( ; ; )
+    {
+        update_telemetry(0.0);
+    }
+}
 ```
 ### Writing the received data into the variable
 
@@ -183,7 +188,7 @@ We will still only do this if:
 * the data was send under topic `foobar`
 * the received data was of type `uint8_t`
 
-The `TM_msg` data provides direct access to the data, but in a direct, undecoded form. To transform this raw data into something that can be written in a variable, we need to use the `emplace` functions. There are different variants of the emplace functions:
+The `TM_msg` data provides direct access to the data, but in a raw, undecoded form. To transform this raw data into something that can be written in a variable, we need to use the `emplace` functions. There are different variants of the emplace functions:
 
 > src/telemetry/headers/telemetry.h
 ````c
@@ -204,11 +209,11 @@ static uint8_t myInc;
 
 void myCustomFunction(TM_state * state,  TM_msg * msg)
 {
-   if(strcmp("foofoo",msg->topic) == 0)
+   if(strcmp("foofoo",msg->topic) == 0) // filter by topic
    {
-      if(msg->type == TM_uint8)
+      if(msg->type == TM_uint8) // then filter by datatype
       {
-         if(emplace_u8(msg, &myInc)
+         if(emplace_u8(msg, &myInc) // Write the received value inside myInc
          {
             // Success ! myInc now still contains the received data
          }
@@ -216,7 +221,7 @@ void myCustomFunction(TM_state * state,  TM_msg * msg)
    }
 }
 ```
-
+ 
 ### Conclusion and going further
 
 This way of specifying behavior is extremely flexible. You build your application with the protocol, and it doesn't get in the way.
