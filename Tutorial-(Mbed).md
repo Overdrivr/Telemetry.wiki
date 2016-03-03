@@ -86,13 +86,13 @@ struct TM_state {
 void main()
 {
     myInc = 0;
-    init_telemetry();
+    Telemetry TM;
     TM_state state;
-    subscribe(myCustomFunction,&state); // Subscribe our function to be notified 
+    TM.sub(myCustomFunction, &state); // Subscribe our function to be notified 
 
     for( ; ; )
     {
-        update_telemetry(0.0);
+        TM.update();
     }
 }
 ```
@@ -178,13 +178,13 @@ struct TM_state {
 void main()
 {
     myInc = 0;
-    init_telemetry();
+    Telemetry TM();
     TM_state state;
-    subscribe(myCustomFunction, &state); 
+    TM.sub(myCustomFunction, &state); 
 
     for( ; ; )
     {
-        update_telemetry(0.0);
+        TM.update();
     }
 }
 ```
