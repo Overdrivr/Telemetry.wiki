@@ -1,3 +1,3 @@
-#### Next > [Protocol description](Protocol-description)
+**Read next** [Protocol description](Protocol-description)
 
-#### Back > [Wiki home](https://github.com/Overdrivr/Telemetry/wiki)
+**Back** [Wiki home](https://github.com/Overdrivr/Telemetry/wiki)
