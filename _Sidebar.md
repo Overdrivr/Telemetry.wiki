@@ -4,6 +4,7 @@
 * [Protocol description](Protocol-description)
 * [All the good stuff inside Telemetry](Awesome-features-overview)
 * [List of supported platforms](https://github.com/Overdrivr/Telemetry/wiki/List-of-supported-platforms)
+* [Good practices (Must-read !)](Good-practices) *in writing*
 
 ### Setup
 
@@ -22,6 +23,9 @@
 
 * Fast debugging with the command line interface (*todo*)
 * Fast prototyping remote program control with python (*todo*)
+
+## Troubleshooting
+* Frequently Asked Questions *todo*
 
 ### Examples and projects
 
