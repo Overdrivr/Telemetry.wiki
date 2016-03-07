@@ -40,7 +40,7 @@ In this example, we have only published a string. This can be useful for sending
 
 *Note*: By default, do not send strings that are longer than 128 characters, otherwise they will be truncated.
 
-[*Full code on mbed and importable program*](https://developer.mbed.org/users/Overdrivr/code/telemetry_example_01/file/c39bdc8eed82/main.cpp)
+[*Full code*](https://github.com/Overdrivr/Telemetry-examples/tree/master/arduino/ex01_publish)
 
 If you connect to the device with pytelemetrycli, you can run a few commands to observe the result desktop-side: 
 *todo : animated ttty gif*
