@@ -43,6 +43,7 @@ From your computer, debug any `telemetry` enabled embedded program, or take cont
 ## Contributing
 
 * Guidelines (*todo*)
+* Setup your environment *todo*
 * Description of the build and test flow (must read for contributors)
 
 ## Hall of fame
