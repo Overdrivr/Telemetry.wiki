@@ -23,6 +23,7 @@ Telemetry TM;
 Initialize it. By default, `Telemetry` will configure the serial port (UART) a baudrate of 9600 bauds.
 
 ```c
+void setup() {
   TM.begin(9600);
 }
 ```
