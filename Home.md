@@ -7,7 +7,7 @@ If you intend to remotely control or monitor an embedded application from your l
 *Note: Wiki in progress. WIP. Improvements in the days to come.*
 
 ## Introduction
-* [Overview of the library](Overview)
+* [Overview of the library](Overview) (*note: needs to be more approachable*) 
 * [Protocol description](Protocol-description)
 * [All the good stuff inside Telemetry](Awesome-features-overview)
 * [List of supported platforms](https://github.com/Overdrivr/Telemetry/wiki/List-of-supported-platforms)
