@@ -8,13 +8,6 @@ If you intend to remotely control or monitor an embedded application from your l
 
 *Note: Wiki in writing. Feel free to send comments or propose modifications.*
 
-## Introduction
-* [Overview of the library](Overview) (*note: needs to be more approachable*) 
-* [Protocol description](Protocol-description)
-* [All the good stuff inside Telemetry](Awesome-features-overview)
-* [List of supported platforms](https://github.com/Overdrivr/Telemetry/wiki/List-of-supported-platforms)
-* [Good practices (Must-read !)](Good-practices) *in writing*
-
 ## Setup
 
 * [ARM Mbed](Installation-(mbed))
@@ -28,11 +21,20 @@ If you intend to remotely control or monitor an embedded application from your l
 * [Telemetry with C api](Tutorial-(C-API))
 * [Advanced features](Advanced-usage)
 
-## Remote debug and control
+## Get started for remote debug and remote control
 From your computer, debug any `telemetry` enabled embedded program, or take control remotely.
+Opening real-time plots is only a command away.
 
 * Fast debugging with the command line interface (*todo*)
 * Writing a python application for controlling an embedded device (*todo*)
+
+## General knowledge
+
+* [Overview of the library](Overview) (*note: needs to be more approachable*) 
+* [Protocol description](Protocol-description)
+* [All the good stuff inside Telemetry](Awesome-features-overview)
+* [List of supported platforms](https://github.com/Overdrivr/Telemetry/wiki/List-of-supported-platforms)
+* [Good practices (Must-read !)](Good-practices) *in writing*
 
 ## Troubleshooting
 * Frequently Asked Questions *todo*
