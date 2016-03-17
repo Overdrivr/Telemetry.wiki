@@ -1,11 +1,3 @@
-### Introduction
-
-* [Overview of the library](Overview)
-* [Protocol description](Protocol-description)
-* [All the good stuff inside Telemetry](Awesome-features-overview)
-* [List of supported platforms](https://github.com/Overdrivr/Telemetry/wiki/List-of-supported-platforms)
-* [Good practices (Must-read !)](Good-practices) *in writing*
-
 ### Setup
 
 * [ARM Mbed](Installation-(mbed))
@@ -19,10 +11,18 @@
 * [Telemetry with C api](Tutorial-(C-API))
 * [Advanced features](Advanced-usage)
 
-### Remote debug and control
+### Get started for remote debug and remote control
 
 * Fast debugging with the command line interface (*todo*)
 * Fast prototyping remote program control with python (*todo*)
+
+### General knowledge
+
+* [Overview of the library](Overview)
+* [Protocol description](Protocol-description)
+* [All the good stuff inside Telemetry](Awesome-features-overview)
+* [List of supported platforms](https://github.com/Overdrivr/Telemetry/wiki/List-of-supported-platforms)
+* [Good practices (Must-read !)](Good-practices) *in writing*
 
 ## Troubleshooting
 * Frequently Asked Questions *todo*
