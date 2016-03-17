@@ -1,10 +1,12 @@
 This wiki will guide you on how to setup and use `telemetry` in your next embedded project.
 
-`telemetry` is a communication protocol. It offers (among many other things) an alternative to `serial.printf` that is smarter, lighter and much more powerful.
+`telemetry` is a communication protocol, meant to run on any embedded platform like `Arduino` or `ARM Mbed`. It offers (among many other things) an alternative to `serial.printf` that is smarter, lighter and much more powerful.
 
-If you intend to remotely control or monitor an embedded application from your laptop, this is the perfect tool for the job.
+If you intend to remotely control or monitor an embedded application from your laptop, this is the perfect tool for the job, combined with the appropriate software on your computer.
 
-*Note: Wiki in progress. WIP. Improvements in the days to come.*
+*todo: schematic of a simple overview `telemetry`, `pytelemetry`, `pytelemetry CLI`*
+
+*Note: Wiki in writing. Feel free to send comments or propose modifications.
 
 ## Introduction
 * [Overview of the library](Overview) (*note: needs to be more approachable*) 
