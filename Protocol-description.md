@@ -22,6 +22,6 @@ Such approach enables an extremely clean architecture, and the very loose coupli
 
 Beyond code simplicity, there is one major advantage with `telemetry`. **The same codebase is used both on laptop or embedded system**. 
 
-There is no master, no slave, no client, no server. simply because there is no need to enforce one. You can implement any with `telemetry`. The consequence, even though the protocol is presented for PC <-> Embedded communications, is that it can actually be used for Embedded <-> Embedded communications or PC <-> PC communications. 
+There is no master, no slave, no client, no server. Simply because there is no need to enforce one. You can implement any communication model with `telemetry`. The consequence, even though the protocol is presented for PC <-> Embedded communications, is that it can actually be used for Embedded <-> Embedded communications or PC <-> PC communications. 
 
 [1]: https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern
