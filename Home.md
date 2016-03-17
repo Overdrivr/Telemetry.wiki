@@ -9,6 +9,7 @@ If you intend to remotely control or monitor an embedded application from your l
 *Note: Wiki in writing. Feel free to send comments or propose modifications.*
 
 ## Introduction
+* Getting started (*tbd*)
 * [Overview of the library](Overview) (*note: needs to be more approachable*) 
 * [Protocol description](Protocol-description)
 * [All the good stuff inside Telemetry](Awesome-features-overview)
