@@ -6,7 +6,7 @@ If you intend to remotely control or monitor an embedded application from your l
 
 *todo: schematic of a simple overview `telemetry`, `pytelemetry`, `pytelemetry CLI`*
 
-*Note: Wiki in writing. Feel free to send comments or propose modifications.
+*Note: Wiki in writing. Feel free to send comments or propose modifications.*
 
 ## Introduction
 * [Overview of the library](Overview) (*note: needs to be more approachable*) 
