@@ -13,7 +13,7 @@
 
 ### Get started for remote debug and remote control
 
-* Fast debugging with the command line interface (*todo*)
+* Fast data visualization with the command line interface (*todo*)
 * Fast prototyping remote program control with python (*todo*)
 
 ### General knowledge
