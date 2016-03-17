@@ -1,6 +1,6 @@
-`telemetry` is a communication protocol library.
+`telemetry` is a library, implementing a communication protocol.
 
-In practice, it provides a set of functions to you, the developer, to improve communication between a PC and an embedded board (Arduino for instance).
+In practice, it provides a set of functions to you, the developer, to exchange different type of data between a computer and an embedded board (Arduino for instance).
 
 ### Why `telemetry` ?
 
