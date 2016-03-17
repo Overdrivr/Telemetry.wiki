@@ -25,8 +25,8 @@ If you intend to remotely control or monitor an embedded application from your l
 From your computer, debug any `telemetry` enabled embedded program, or take control remotely.
 Opening real-time plots is only a command away.
 
-* Fast debugging with the command line interface (*todo*)
-* Writing a python application for controlling an embedded device (*todo*)
+* Fast data visualization with the command line interface (*todo*)
+* Writing a python script for controlling an embedded device (*todo*)
 
 ## General knowledge
 
