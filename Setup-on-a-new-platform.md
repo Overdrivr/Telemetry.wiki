@@ -1,4 +1,4 @@
-To setup telemetry on a new platform, the only requirement is to define appropriately a specific data structure.
+To setup telemetry on a new platform, first, include, `telemetry_core.h`.  Next, you must define appropriately a specific data structure an initialize its elements.
 
 This data structure is declared by `telemetry` but it's your job, for adding a new platform, to initialize it properly.
 
