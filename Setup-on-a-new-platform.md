@@ -47,7 +47,7 @@ And give to each function pointer of `transport` the corresponding uart function
 ```
 And initialize telemetry with it.
 ```c
-initialize_telemetry(&transport);
+init_telemetry(&transport);
 ```
 And that's it ! You have successfully added `telemetry` to your platform.
 
