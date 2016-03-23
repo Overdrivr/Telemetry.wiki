@@ -65,7 +65,7 @@ At this point, you know how to send the data from the device to the computer. Bu
 `telemetry` can notify you by calling one of your own custom function every time a frame is received.
 This is called subscribing. 
 
-Example for the [Telemetry-examples](https://github.com/Overdrivr/Telemetry-examples/blob/master/arduino/ex05_subscribe/ex03_subscribe.ino) repository:
+Example from the [Telemetry-examples](https://github.com/Overdrivr/Telemetry-examples/blob/master/arduino/ex05_subscribe/ex03_subscribe.ino) repository:
 
 ``` cpp
 #include <Telemetry.h>
