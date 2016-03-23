@@ -64,7 +64,7 @@ Here is an example of such a function.
 ```c
 void myCustomFunction(TM_state * state,  TM_msg * msg)
 {
-    // For now, do nothing
+    // Your code
 }
 ```
 
