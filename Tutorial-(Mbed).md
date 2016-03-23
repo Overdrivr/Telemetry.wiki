@@ -80,15 +80,14 @@ void myCustomFunction(TM_state * state, TM_msg * msg)
     myInc++;
 }
 
-struct TM_state {
-};
-
 void main()
 {
     myInc = 0;
     Telemetry TM;
-    TM_state state;
-    TM.sub(myCustomFunction, &state); // Subscribe our function to be notified 
+
+    // Subscribe our function to be notified 
+    // NULL for 2nd argument because we don't need to pass user data for now
+    TM.sub(myCustomFunction, NULL); 
 
     for( ; ; )
     {
@@ -172,15 +171,11 @@ void myCustomFunction(TM_state * state,  TM_msg * msg)
    }
 }
 
-struct TM_state {
-};
-
 void main()
 {
     myInc = 0;
-    Telemetry TM();
-    TM_state state;
-    TM.sub(myCustomFunction, &state); 
+    Telemetry TM;
+    TM.sub(myCustomFunction, NULL); 
 
     for( ; ; )
     {
