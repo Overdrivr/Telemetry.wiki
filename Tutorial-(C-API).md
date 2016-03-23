@@ -72,7 +72,7 @@ void main()
 {
     myInc = 0;
     init_telemetry();
-    subscribe(myCustomFunction); // Subscribe our function to be notified 
+    subscribe(myCustomFunction, NULL); // Subscribe our function to be notified. Put NULL to indicate no user data
 
     for( ; ; )
     {
@@ -81,7 +81,7 @@ void main()
 }
 ```
 
-In this code, what happens ? Well, each time a new frame is received, `myCustomFunction` is called during `update_telemetry` and the variable `myInc` is incremented.
+In this code, each time a new frame is received, `myCustomFunction` is called during `update_telemetry` and the variable `myInc` is incremented.
 
 ### Filtering by topic
 Incrementing a variable for any received frame is fine but not that much interesting. Let's spice things up a little bit.
