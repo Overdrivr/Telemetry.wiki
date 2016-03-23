@@ -56,3 +56,50 @@ Hello
  >: print Hello
 World
 ```
+
+## Subscribing
+*Note: In writing*
+### Minimal code
+At this point, you know how to send the data from the device to the computer. But what about the other way around ?
+
+`telemetry` can notify you by calling one of your own custom function every time a frame is received.
+This is called subscribing. 
+
+Example for the [Telemetry-examples](https://github.com/Overdrivr/Telemetry-examples/blob/master/arduino/ex05_subscribe/ex03_subscribe.ino) repository:
+
+``` cpp
+#include <Telemetry.h>
+
+// Put writeable parameters in this struct
+struct TM_state
+{
+  int32_t someParam;
+};
+
+// Function called each time a new frame is received by Telemetry
+void on_new_frame(TM_state* state, TM_msg * msg){
+  state->someParam += 1; // Received one more frame
+}
+
+Telemetry TM;
+TM_state myParameters;
+
+void setup() {
+  // Init the writeable parameter
+  myParameters.someParam = 0;
+  
+  TM.begin(115200);
+
+  // Subscribe our function to be notified when a new frame is
+  // received
+  TM.sub(on_new_frame, &myParameters);
+}
+
+void loop() {
+  TM.pub_i32("feedback",myParameters.someParam);
+  TM.update();
+  delay(10); 
+}
+```
+
+You may also want to check at this point the [list of examples](https://github.com/Overdrivr/Telemetry/wiki/Projects-using-telemetry).
