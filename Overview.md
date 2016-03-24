@@ -17,7 +17,7 @@ To identify each piece of information sent over the channel, `telemetry` lets yo
 ```c
 // topic here is 'someTopic'
 // Data is unsigned integer with value 123
-publish_u8("someTopic,123);
+publish_u8("someTopic",123);
 ```
 
 Thus, any communication frame sent by telemetry contains the topic (a string of characters) and the data itself (a number or a message). It also contains extra fields to ensure the frame was not corrupted, etc. You can use the following mental model of the frame.
