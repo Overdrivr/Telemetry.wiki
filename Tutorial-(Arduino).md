@@ -59,47 +59,38 @@ World
 
 ## Subscribing
 *Note: In writing*
-### Minimal code
-At this point, you know how to send the data from the device to the computer. But what about the other way around ?
-
-`telemetry` can notify you by calling one of your own custom function every time a frame is received.
-This is called subscribing. 
 
 Example from the [Telemetry-examples](https://github.com/Overdrivr/Telemetry-examples/blob/master/arduino/ex05_subscribe/ex03_subscribe.ino) repository:
+At this point, you know how to send data **from** the device **to** the computer.
 
-``` cpp
-#include <Telemetry.h>
+The other way around is just as simple.
 
-// Put writeable parameters in this struct
-struct TM_state
-{
-  int32_t someParam;
-};
+`telemetry` lets you *attach* any variable to a given topic.
 
-// Function called each time a new frame is received by Telemetry
-void on_new_frame(TM_state* state, TM_msg * msg){
-  state->someParam += 1; // Received one more frame
-}
+Every time a new value under the given topic is received, the attached variable will be updated (if received type and variable type match). This is called subscribing a variable to a topic.
 
+```c
+uint8_t myInc = 0;
 Telemetry TM;
-TM_state myParameters;
 
 void setup() {
-  // Init the writeable parameter
-  myParameters.someParam = 0;
-  
-  TM.begin(115200);
+  TM.begin(9600);
+  // Subscribe myInc variable to topic "foo"
+  TM.attach_u8_to("foo",&myInc); 
 
-  // Subscribe our function to be notified when a new frame is
-  // received
-  TM.sub(on_new_frame, &myParameters);
 }
-
-void loop() {
-  TM.pub_i32("feedback",myParameters.someParam);
+   
+void loop(){
   TM.update();
-  delay(10); 
 }
 ```
 
-You may also want to check at this point the [list of examples](https://github.com/Overdrivr/Telemetry/wiki/Projects-using-telemetry).
+In this code, the variable myInc is updated with any new value received under topic "foo" with a payload of type uint8. The update is performed during TM.update().
+
+You can attach all standard integer types and float numbers to any topic using this method.
+ 
+### Conclusion and going further
+
+At this point, you are now able to exchange data with a computer in both ways, with minimal efforts.
+
+You may want to check at this point more [advanced features](Advanced-usage) or the [list of examples](Projects-using-telemetry).
