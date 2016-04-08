@@ -17,16 +17,16 @@ If you intend to remotely control or monitor an embedded application from your l
 ## Get started for embedded platforms
 
 * [Telemetry with Mbed and C++](Tutorial-(Mbed))
-* [Telemetry with Arduino](Tutorial-(Arduino)) *to be done*
-* [Telemetry with C api](Tutorial-(C-API))
-* [Advanced features](Advanced-usage)
+* [Telemetry with Arduino](Tutorial-(Arduino))
+* [Telemetry with C api](Tutorial-(C-API)) *to rewrite*
+* [Advanced features](Advanced-usage) *to rewrite*
 
 ## Get started for remote debug and remote control
 From your computer, debug any `telemetry` enabled embedded program, or take control remotely.
 Opening real-time plots is only a command away.
 
-* Fast data visualization with the command line interface (*todo*)
-* Writing a python script for controlling an embedded device (*todo*)
+* Fast data visualization with the command line interface *to be done*
+* Writing a python script for controlling an embedded device *to be done*
 
 ## General knowledge
 
