@@ -41,7 +41,7 @@ foo
 [Overview of the complete script](https://gist.github.com/Overdrivr/6c0a9eac19b235fce347)
 
 ## Subscribing
-** Note : to rewrite with new API **
+**Note : to rewrite with new API**
 ### Minimal code
 At this point, you know how to send the data from the device to the computer. But what about the other way? What about sending data from the computer so you can control the device at distance?
 
