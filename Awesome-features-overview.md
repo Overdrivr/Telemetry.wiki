@@ -87,33 +87,20 @@ int main()
 #### that is also natively understood by the plots that use the index for x axis
 ![Preview of the real-time plots](https://raw.githubusercontent.com/Overdrivr/pytelemetrycli/master/graph.png)
 
-#### Telemetry enables writing parameters from the PC in an absolutely safe manner
+#### Telemetry lets you update variables remotely from the PC
 
 ```c
 #include "telemetry/Telemetry.hpp"
 
-struct TM_state {
-   int8_t myParameter;
-};
-
-void process(TM_state * state, TM_msg * msg)
-{
-    int8_t received;
-    if(emplace_i8(mgs, &received)) // Write on any received topic
-    {
-        state->myParameter = (received <= 5) ? received : 5 ; // Only write if safe (e.g. < 5)
-    }
-}
-
 int main()
 {
    Telemetry TM;
-   TM_state state;
-   Tm.subscribe(process, &state); // Pass `state` data to the process function 
+   int8_t myParameter;
+   TM.attach_i8_to("foo", &myParameter); // myParameter will be updated on new int8 data received under "foo" 
    
    for( ; ; )
    {
-       TM.update(); // state.myParameter updated in process(..) and also accessible in main
+       TM.update();
    }
 }
 ``` 
@@ -140,41 +127,6 @@ Connected to com20 at [9600] bauds.
 
     transport.disconnect()
 ```
-
-#### Telemetry also lets you write parameters only for a given received topic
-
-```c
-#include "telemetry/Telemetry.hpp"
-
-struct TM_state {
-   int8_t myParameter;
-};
-
-void process(TM_state * state, TM_msg * msg)
-{
-    int8_t received;
-    if(emplace_i8(mgs, &received))
-    {
-        if(strcmp(msg->topic, "foobar") == 0) // Write parameter only for received topic `foobar`
-        {
-             state->myParameter = received;
-        }
-        
-    }
-}
-
-int main()
-{
-   Telemetry TM;
-   TM_state state;
-   Tm.subscribe(process, &state); // Pass `state` data to the process function 
-   
-   for( ; ; )
-   {
-       TM.update(); // state.myParameter updated in process(..) and also accessible in main
-   }
-}
-``` 
 
 #### and also
 
