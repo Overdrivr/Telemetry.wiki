@@ -1,12 +1,37 @@
-This wiki will guide you on how to setup and use `telemetry` in your next embedded project.
+`telemetry` is a lightweight and unobtrusive communication protocol, suitable for end-application or debug of communication-based embedded programs.
 
-`telemetry` is a communication protocol, meant to run on any embedded platform like `Arduino` or `ARM Mbed`. It offers (among many other things) an alternative to `serial.printf` that is smarter, lighter and much more powerful.
+`telemetry` runs on `Arduino`, `ARM Mbed`, or any embedded platform really.
 
-If you intend to remotely control or monitor an embedded application from your laptop, this is the perfect tool for the job, combined with the appropriate software on your computer.
+```
+void main()
+{
+    Telemetry TM;
+    uint8_t i = 0;
+    
+    // Attach i variable to topic "foo"
+    // i will be updated when data is received on foo
+    TM.attach_u8_to("foo",&i); 
 
-*todo: schematic of a simple overview `telemetry`, `pytelemetry`, `pytelemetry CLI`*
+    for( ; ; )
+    {
+        // Send value of i on topic "bar"
+        TM.publish("bar",i);
+        TM.update();
+    }
+}
 
-*Note: Wiki in writing. Feel free to send comments or propose modifications.*
+```
+
+Features:
+* Remote live **data vizualisation** of embedded program data
+* Remote update of parameters
+* Remote detection of IO issues (undersized buffer, excessive data rate) 
+
+If you intend to remotely control or monitor an embedded application from your laptop, this is the perfect tool for the job, combined with the [pytelemetry command line interface](https://github.com/Overdrivr/pytelemetrycli).
+
+![Overview](https://raw.githubusercontent.com/Overdrivr/Telemetry/master/pubsub_overview.png)
+
+The command line interface lets you open plots on live received data, update parameters remotely and much more.
 
 ## Setup
 
