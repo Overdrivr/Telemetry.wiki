@@ -1,14 +1,14 @@
-This tutorial will guide you on how to communicate in both ways with an [Mbed](https://developer.mbed.org/platforms/) device, to your computer, in just a few lines of code and a matters of minutes.
+This tutorial will guide you on how to establish bi-directionnal communication between an [Mbed](https://developer.mbed.org/platforms/) device and your computer, in just a few lines of code.
 
 If you don't know yet how to setup `telemetry` on mbed, see the [previous tutorial](Installation-(mbed)).
 
 For this tutorial, you will also need to import the `mbed` library.
 
 ## Publishing
-Let's start off by sending data from the mbed board to the computer.
-With Telemetry, sending data is called `publishing`.
+Let's start off by sending data from the mbed board to the computer. With telemetry, sending data is called `publishing`.
+Any data is published to a `topic`, which is basically a label. 
 
-In your main.cpp file, instantiate the Telemetry class. By default it will use the serial port (UART) with a baudrate of 9600 bauds.
+The following code publishes random data every 300 ms to the computer.
 
 ```cpp
 #include "Telemetry.h"
@@ -16,18 +16,11 @@ In your main.cpp file, instantiate the Telemetry class. By default it will use t
 
 int main()
 {
-   Telemetry TM;
-```
-
-Create a timer to limit the rate at which we are going to publish.
-
-```cpp
+    Telemetry TM;
+    
     Timer refresh;
     refresh.start();
-```
 
-Finally, the next code publishes some random data on a topic called "rand" every hundred milliseconds
-```c
     for( ; ; )
     {
         if(refresh.read_ms() > 300)
@@ -37,6 +30,12 @@ Finally, the next code publishes some random data on a topic called "rand" every
         }
     }
 ```
+
+First, the Telemetry class is instantiated. By default it will use the serial port (UART) with a baudrate of 9600 bauds.
+
+Then, a timer is created to limit the rate at which we are going to publish.
+
+Finally, every 300 ms random data is published on a topic called "rand".
 
 [*Full code on mbed and importable program*](https://developer.mbed.org/users/Overdrivr/code/telemetry_example_01/file/c39bdc8eed82/main.cpp)
 
