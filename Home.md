@@ -31,7 +31,7 @@ If you intend to remotely control or monitor an embedded application from your l
 
 ![Overview](https://raw.githubusercontent.com/Overdrivr/Telemetry/master/pubsub_overview.png)
 
-The command line interface lets you open plots on live received data, update parameters remotely and much more.
+The command line interface accepts simple commands to open plots on live received data, update parameters remotely and much more.
 
 ## Setup
 
