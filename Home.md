@@ -2,7 +2,7 @@
 
 `telemetry` runs on `Arduino`, `ARM Mbed`, or any embedded platform really.
 
-```
+```cpp
 void main()
 {
     Telemetry TM;
