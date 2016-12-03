@@ -80,7 +80,7 @@ uin32_t foo = 0;
 transport.attach_u32_to("myFooVar", &foo);
 ```
 
-Now, on each ```c transport.update();``` if fresh data were received, the attached variables will be update with the new value.
+Now, on each ``` transport.update();``` if fresh data were received, the attached variables will be update with the new value.
 
 An other awesome feature is to attach a function than can be call when fresh data are received under the attached topic name. See this example : 
 ```c
