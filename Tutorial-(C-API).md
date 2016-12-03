@@ -42,6 +42,7 @@ foo
 
 ## Subscribing
 **New API wiki**
+
 At this point, you know how to send the data from the device to the computer. But what about the other way? What about sending data from the computer so you can control the device at distance?
 
 `telemetry` can notify you by calling one of your own custom function every time a frame is received.
@@ -54,6 +55,8 @@ If you are on a supported platform:
 void main()
 {
    init_telemetry();
+   //...
+}
 ```
 On non officially supported platforms (see [Setup on a new platform](https://github.com/Overdrivr/Telemetry/wiki/Setup-on-a-new-platform))
 ```c
@@ -67,15 +70,17 @@ void main()
     init_telemetry(&transport);
 
     init_telemetry(&transport);
+    //...
+}
 ```
 
-And then, attach some variables to be change from the computer like this:
+And then, attach some variables to be changed from the computer like this:
 ```c
 uin32_t foo = 0;
 transport.attach_u32_to("myFooVar", &foo);
 ```
 
-New, on each ```c transport.update();``` if fresh data were received, the attached variables will be update with the new value.
+Now, on each ```c transport.update();``` if fresh data were received, the attached variables will be update with the new value.
 
 An other awesome feature is to attach a function than can be call when fresh data are received under the attached topic name. See this example : 
 ```c
@@ -85,7 +90,7 @@ void myBarFunction(void)
     // Lot of funny things to do here
 }
 // In the main, attach you fonction 'myBarFunction' to the topic 'myBarFun'
-transport.attach_u32_to("myBarFun", myBarFunction);
+transport.attach("myBarFun", myBarFunction);
 ```
 
 **Note : to rewrite with new API**
