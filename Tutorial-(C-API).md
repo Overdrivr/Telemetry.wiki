@@ -1,8 +1,11 @@
-This tutorial will guide you on how to `publish` some data from an embedded platform, to your computer, in just a few lines of code. Then, you will learn how to write, from the computer, parameters on the embedded platform. 
+This tutorial will guide you on how to exchange data between an embedded board and an host computer using `Telemetry`.
+
+* Sending data from the embedded board is called *publishing*.
+* Receiving data from the host computer is done by *subscribing*. You can subscribe a variable to a given data topic. Everytime new data is received on this topic, the variable will be updated automatically.
 
 ## Publishing
 
-In the main.c file, start off by initializing the library.
+In the main.c file, start by initializing the library.
 
 If you are on a supported platform:
 ```c
@@ -15,11 +18,16 @@ On non officially supported platforms (see [Setup on a new platform](https://git
 void main()
 {
    TM_transport transport;
-   // [..] transport initialization
+   // Define your transport callback functions
+   transport.read = myRead;
+   transport.write = myWrite; 
+   transport.readable = myReadable;
+   transport.writeable = myWriteable;
+   //
    init_telemetry(&transport);
 ```
 
-Now, publishing on a topic called "foo" every hundred milliseconds can be done simply with
+After initialization, publishing regularly on topic "foo" is done like this
 ```c
    for( ; ; )
    {
@@ -40,49 +48,25 @@ foo
 
 [Overview of the complete script](https://gist.github.com/Overdrivr/6c0a9eac19b235fce347)
 
-## Subscribing
-**New API wiki**
+## Subscribing 
 
-At this point, you know how to send the data from the device to the computer. But what about the other way? What about sending data from the computer so you can control the device at distance?
+To update variables on the embedded board remotely, Telemetry lets you subscribe a variable to a topic.
 
-`telemetry` can notify you by calling one of your own custom function every time a frame is received.
-This is called subscribing. Here is how you do it.
-
-As for sending data, in the main.c file, start off by initializing the library.
-
-If you are on a supported platform:
-```c
-void main()
-{
-   init_telemetry();
-   //...
-}
-```
-On non officially supported platforms (see [Setup on a new platform](https://github.com/Overdrivr/Telemetry/wiki/Setup-on-a-new-platform))
-```c
-void main()
-{
-    TM_transport transport;
-    transport.read = myRead;
-    transport.write = myWrite; 
-    transport.readable = myReadable;
-    transport.writeable = myWriteable;
-    init_telemetry(&transport);
-
-    init_telemetry(&transport);
-    //...
-}
-```
-
-And then, attach some variables to be changed from the computer like this:
+After initalization, attach the variable `foo` to the topic `myFooVar` (you can give use name you want, but it's recommended to keep names small):
 ```c
 uin32_t foo = 0;
 transport.attach_u32_to("myFooVar", &foo);
 ```
 
-Now, on each ``` transport.update();``` if fresh data were received, the attached variables will be update with the new value.
+Then, in your main loop call:
 
-An other awesome feature is to attach a function than can be call when fresh data are received under the attached topic name. See this example : 
+```
+transport.update();
+```
+
+Each time data is received on `myFooVar` topic, the attached variable `foo` will be updated with this new value.
+
+You can also attach a function to a topic. See this example : 
 ```c
 // Fonction you want to attach to a topic 
 void myBarFunction(void) 
@@ -93,8 +77,9 @@ void myBarFunction(void)
 transport.attach("myBarFun", myBarFunction);
 ```
 
-**Note : to rewrite with new API**
-### Minimal code
+That's it ! Below is the documentation for the older and deprecated API, which should be removed in a near future and should not interested you.
+
+## Subscribing (old API)
 At this point, you know how to send the data from the device to the computer. But what about the other way? What about sending data from the computer so you can control the device at distance?
 
 `telemetry` can notify you by calling one of your own custom function every time a frame is received.
