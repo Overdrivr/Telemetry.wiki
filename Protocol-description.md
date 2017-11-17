@@ -12,7 +12,7 @@ The frame has the following structure.
 * Header: Header is a 2 bytes indicator. For now, `B2` is used only for indicating the type of the payload (uint8_t, float, etc.). B1 might be used in the future for holding major protocol version.
 * topic: Topic of the frame, encoded in ASCII. No restrictions on character set for now, in the future inputs will be sanitized to avoid some special characters.
 * payload: Binary (little endian) or string payload (ASCII).
-* CRC : See [here](https://github.com/Overdrivr/Telemetry/blob/master/src/crc16/c/crc16.c) for implementation details
+* CRC : See [here](https://github.com/Overdrivr/Telemetry/blob/master/src/telemetry/c/crc16.c) for implementation details
 
 ### More about the protocol
 
